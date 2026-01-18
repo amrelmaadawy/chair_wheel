@@ -1,0 +1,31 @@
+name: wheelchair_health_app
+description: Real Wheelchair Control
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # ✅ المكتبات المثبتة
+  provider: ^6.0.5
+  flutter_blue_plus: ^1.32.0
+  intl: ^0.18.1
+  shared_preferences: ^2.2.0
+  fl_chart: ^0.66.0
+  curved_navigation_bar: ^1.0.6
+  
+  # ❗ اختياري (إذا أردت curved navigation)
+  # curved_navigation_bar: ^1.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true  # ✅ مهم لبعض المكتبات
